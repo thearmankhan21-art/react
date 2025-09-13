@@ -1,0 +1,93 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+.main-menu li
+{
+  float: left;
+  padding: 10px 30px;
+  background-color: brown;
+  color: white;
+  list-style-type: none;
+}
+.main-menu li a
+{
+   color: white;
+ text-decoration: none;
+}
+.flip-card {
+  background-color: transparent;
+  width: 300px;
+  height: 300px;
+  perspective: 1000px;
+}
+
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+  box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+}
+
+.flip-card:hover .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+.flip-card-front, .flip-card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+.flip-card-front {
+  background-color: #bbb;
+  color: black;
+}
+
+.flip-card-back {
+  background-color:rgb(205, 164, 88);
+  color: white;
+  transform: rotateY(180deg);
+}
+.main-menu{
+  float: left;
+  list-style-type: none;
+  background-color: white;
+  text-align: center;
+
+}
+.main-menu ul a{
+  text-decoration: none;
+  padding: 10px 25px;
+}
+.arman{
+  text-align: center;
+}
+.dell{
+  text-align: center;
+  background-color: violet;
+  color: white;
+  font-family: cursive;
+}
+.key{
+  text-align: center;
+  background-color: indigo;
+  color:white;
+  font-family: cursive;
+}
+
+

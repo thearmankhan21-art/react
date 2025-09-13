@@ -1,0 +1,103 @@
+.header {
+  background-color: rgb(14, 70, 130);
+  color: white;
+  height: 288px;
+  text-align: center;
+  padding: 80px;
+}
+
+.header h1 {
+  font-size: 48px;
+}
+
+.header h4 {
+  font-size: 20px;
+  padding-top: 10px;
+}
+
+#btn {
+  width: 640.8px;
+  height: 40px;
+  background-color: rgb(76, 147, 241);
+  border: none;
+  margin-top: 10px;
+}
+.col-lg-6 h1{
+    text-align: center;
+    margin-top: 50px;
+}
+form{
+  margin-top: 70px;
+}
+
+#main {
+  height: 997px;
+  width: 760px;
+  padding-left: 50px;
+  margin-top: 30px;
+  padding: 60px;
+  box-shadow: 5px 6px 8px gray;
+}
+
+#main h3 {
+  text-align: center;
+  font-size: 40px;
+
+}
+
+#aa {
+  width: 700px;
+  height: 96px;
+   margin-top: 30px;
+}
+
+#bb {
+  width: 700px;
+  height: 96px;
+   margin-top: 30px;
+}
+
+#cc {
+  width: 700px;
+  height: 96px;
+   margin-top: 30px;
+}
+
+#dd{
+  width: 700px;
+  height: 94px;
+  
+   margin-top: 30px;
+}
+#main h4{
+  text-align: center;
+}
+#main img{
+  height: 250px;
+  padding-left: 80px;
+}
+#fott{
+ background-color: bisque;
+}
+#fott h1{
+  text-align: center;
+}
+.col-lg-4{
+  margin-top: 20px;
+  border: 3px solid wheat;
+  border-radius: 5px solid grey;
+  width: 242px;
+  height: 280px;
+  margin-left: 180px;
+  text-align: center;
+}
+.col-lg-4 button{
+  border-radius: 10px;
+  background-color: skyblue;
+  height: 40px;
+  width: 135px;
+  border: none;
+}
+.col-lg-4 :hover{
+  
+}

@@ -1,0 +1,95 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+#header h1{
+    font-size:48 ;
+}
+#header p{
+    font-size: 20px;
+}
+#header{
+    text-align: center;
+    background-color:  rgb(5, 109, 244);
+    color: white;
+    height: 288px;
+    padding-top: 80px;
+}
+#main h2{
+    font-size: 36px;
+}
+#main p{
+    font-size: 20px;
+}
+#main{
+    text-align: center;
+    height: 6459px;
+    padding-top: 64px;
+}
+.col-lg-4{
+  text-align: left;
+  padding: 24px;
+  border-left: 3px solid rgb(22, 137, 244);
+  
+}
+.col-lg-4 h5{
+    font-size: 24px;
+}
+.col-lg-4 h6{
+    font-size: 16px;
+}
+.col-lg-4 button{
+    margin-right: 20px;
+    border-radius: 10px;
+    height: 40px;
+    font-size: 16px;
+    padding: 8px 16px;
+    background-color: rgb(32, 109, 225);
+    color: white;
+    border: 2px solid white;
+}
+#content{
+    background-color: rgb(166, 186, 215);
+    margin-top: 100px;
+    height: 296px;
+
+}
+#content h2{
+    font-size: 48px;
+    padding-top: 50px;
+}
+#content h1{
+    padding-top: 50px;
+    font-size: 32px;
+    color: rgb(18, 108, 233);
+}
+#content p{
+     font-size: 16px;
+}
+#menu{
+    margin-top: 50px;
+}
+.armnn{
+    height: 384px;
+    background-color: rgb(6, 111, 248);
+    padding: 192px;
+    margin-top: 80px;
+    color: white;
+}
+.footer h2{
+    font-size: 36px;
+   
+}
+.footer p{
+    font-size: 20px;
+    padding-top: 15px;
+}
+.footer{
+    height: 336px;
+    background-color:rgb(193, 178, 178);
+    margin-top: 70px;
+    border-left: none;
+    border-right: none;
+}
+
+

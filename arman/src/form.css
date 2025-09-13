@@ -1,0 +1,94 @@
+header {
+    margin: 0px;
+    padding: 0px;
+    background-color: rgb(1, 95, 247);
+    height: 316px;
+    text-align: center;
+    padding: 80px;
+}
+header h1{
+    font-size: 48px;
+    color: white;
+}
+header p{
+    font-size: 20px;
+    color: white;
+}
+section{
+    height:918px;
+    background-color: white;
+    padding-top: 64px;
+}
+.head{
+    padding-top: 70px;
+}
+#content{
+    height: 790px;
+    background-color: white;
+    margin-top: 15px;
+   
+}
+#content h1{
+    font-size: 30px;
+}
+#content p{
+    font-size: 16px;
+}
+.col-lg-6 img{
+    width: 494px;
+    height: 600px;
+    border: solid;
+    background-color: red;
+    border-width: 10px;
+}
+ #sign{
+   text-align: center;
+   background-color: rgb(198, 222, 22);
+    width: 494px;
+}
+#menu{
+    background-color: wheat;
+}
+#menu h4{
+    font-size: 30px;
+}
+#menu p{
+    font-size: 16px;
+}
+#name{
+   font-size: 36px;
+   text-align: center;
+   margin-top: 100px;
+}
+#foot{
+    margin-top: 70px;
+    text-align: center;
+}
+#foot p{
+    font-size: 16px;
+}
+.footer{
+    margin-top: 40px;
+     height: 320px;
+     width: 100%;
+     background-color: rgb(5, 109, 244);
+     padding-top: 64px;
+     text-align: center;
+     color: white
+     
+    
+}
+.footer h5{
+    font-size: 36px;
+}
+.footer p{
+    font-size: 20px;
+}
+.footer button{
+    width: 163px;
+    height: 40px;
+    border-radius: 70px;
+    border: 2px solid white;
+    color: rgb(5, 109, 244);
+    margin-top: 20px;
+}

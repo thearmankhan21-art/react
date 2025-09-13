@@ -1,0 +1,57 @@
+#header{
+    height: 288px;
+    padding: 80px;
+    background-color: rgb(25, 109, 212);
+    text-align: center;
+    color: white;
+}
+
+
+#header h1{
+    font-size: 48px;  
+}
+#header p{
+    padding-top: 20px;
+    font-size: 20px;
+}
+.menu h{
+    font-size: 36px;
+    height: 40px;
+    color: rgb(38, 106, 173);
+}
+.menu p{
+    font-size: 16px;
+    height: 24px;
+    
+}
+.menu{
+    text-align: center;
+    padding: 48px 0px;
+    background-color: rgb(198, 216, 233);
+}
+#content{
+    text-align: center;
+    margin-top: 40px;
+}
+#content h2{
+    font-size: 36px;
+}
+#content p{
+    font-size: 20px;
+}
+#main {
+    margin-top: 40px;
+   
+}
+.col-lg-4 {
+    width: 369px;
+    height: 288px;
+    box-shadow: 3px 4px 2px gray;
+    padding: 10px;
+    border-radius: 20px;
+   
+}
+.col-lg-4:hover{
+    scale: 110%;
+    transition: 2s;
+}

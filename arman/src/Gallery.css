@@ -1,0 +1,29 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.header{
+    height: 338px;
+    background-color: rgb(58, 87, 216);
+    color: white;
+    padding: 80px;
+    text-align: center;
+    margin-bottom: 50px;
+}
+.header h1{
+    font-size:48px;
+}
+.header p{
+    font-size: 20px;
+    padding-top: 20px;
+}
+.col-lg-4{
+
+    margin-bottom: 30px;
+    box-shadow: 1px 2px 2px rgb(236, 232, 232);
+    
+}
+.col-lg-4 img{
+    border-radius: 10px;
+    padding-bottom: 20px;
+}
